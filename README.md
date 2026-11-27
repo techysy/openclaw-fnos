@@ -1,8 +1,10 @@
 # openclaw-fnos
 
-> **⚠️ 本项目已归档（2026-11-20）。**
-> 飞牛官方 `trim.openclaw` 已恢复更新（2026.8.35-6，自带数据迁移），请优先使用官方应用。
-> 本项目保留作为技术记录，详见 [ARCHIVE.md](./ARCHIVE.md)。
+> **项目现状**：生产环境使用 **3.4.3**（内嵌官方面板 + 本项目增强，端口 36420）。
+> 本仓库公开的是可开源部分：自研面板 1.0.0 + [enhancements/](./enhancements/) 中的原创增强。
+> 内嵌飞牛官方代码的完整构建不入库（授权原因）。
+>
+> 排障经验见 [ARCHIVE.md](./ARCHIVE.md) —— 含 8 个实际踩过的坑。
 
 **OpenClaw for fnOS** — a community-built management panel for running
 [OpenClaw](https://openclaw.ai) on fnOS NAS, with automatic database
